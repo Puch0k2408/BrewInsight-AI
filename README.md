@@ -1,5 +1,7 @@
 # BrewInsight AI
 
+[![Tests](https://github.com/Puch0k2408/BrewInsight-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/Puch0k2408/BrewInsight-AI/actions/workflows/ci.yml)
+
 **Customer feedback intelligence · FMCG · ML / LLM / SQL**
 
 Исследовательский MVP для маркетинга и контроля качества: обработка отзывов, приоритизация товаров для ручной проверки, классификация тональности и извлечение причин жалоб. Учебный проект, не продукт или данные конкретной пивоваренной компании.
