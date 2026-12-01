@@ -1,0 +1,46 @@
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+.coverage
+htmlcov/
+.ruff_cache/
+.mypy_cache/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Databases and trained models
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.joblib
+*.pkl
+
+# Raw datasets
+data/raw/
+
+# Local experiment artifacts
+artifacts/
+
+# Archives, backups and logs
+*.zip
+*.log
+BrewInsight-backup*/

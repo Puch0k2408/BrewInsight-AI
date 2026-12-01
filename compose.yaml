@@ -1,0 +1,33 @@
+name: brewinsight-docker
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: brew
+      POSTGRES_PASSWORD: brew
+      POSTGRES_DB: brew
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U brew -d brew"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://brew:brew@db:5432/brew
+    ports:
+      - "127.0.0.1:8503:8501"
+    volumes:
+      - docker_artifacts:/app/artifacts
+      - type: bind
+        source: ./data/raw
+        target: /input
+        read_only: true
+volumes:
+  pgdata:
+  docker_artifacts:

@@ -1,0 +1,147 @@
+{
+  "train_rows": 892,
+  "test_rows": 299,
+  "train_products": 18,
+  "test_products": 6,
+  "split": "product-disjoint, seed 42",
+  "baseline": {
+    "macro_f1": 0.17081260364842454,
+    "report": {
+      "negative": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 96.0
+      },
+      "neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 100.0
+      },
+      "positive": {
+        "precision": 0.34448160535117056,
+        "recall": 1.0,
+        "f1-score": 0.5124378109452736,
+        "support": 103.0
+      },
+      "accuracy": 0.34448160535117056,
+      "macro avg": {
+        "precision": 0.11482720178372352,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.17081260364842454,
+        "support": 299.0
+      },
+      "weighted avg": {
+        "precision": 0.11866757642531961,
+        "recall": 0.34448160535117056,
+        "f1-score": 0.17652539975706752,
+        "support": 299.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        96
+      ],
+      [
+        0,
+        0,
+        100
+      ],
+      [
+        0,
+        0,
+        103
+      ]
+    ],
+    "label_order": [
+      "negative",
+      "neutral",
+      "positive"
+    ]
+  },
+  "tfidf_logreg": {
+    "macro_f1": 0.9023039664711748,
+    "report": {
+      "negative": {
+        "precision": 0.9111111111111111,
+        "recall": 0.8541666666666666,
+        "f1-score": 0.8817204301075269,
+        "support": 96.0
+      },
+      "neutral": {
+        "precision": 0.8857142857142857,
+        "recall": 0.93,
+        "f1-score": 0.9073170731707317,
+        "support": 100.0
+      },
+      "positive": {
+        "precision": 0.9134615384615384,
+        "recall": 0.9223300970873787,
+        "f1-score": 0.9178743961352657,
+        "support": 103.0
+      },
+      "accuracy": 0.903010033444816,
+      "macro avg": {
+        "precision": 0.9034289784289783,
+        "recall": 0.9021655879180152,
+        "f1-score": 0.9023039664711748,
+        "support": 299.0
+      },
+      "weighted avg": {
+        "precision": 0.9034268685606478,
+        "recall": 0.903010033444816,
+        "f1-score": 0.9027355565529368,
+        "support": 299.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        82,
+        8,
+        6
+      ],
+      [
+        4,
+        93,
+        3
+      ],
+      [
+        4,
+        4,
+        95
+      ]
+    ],
+    "label_order": [
+      "negative",
+      "neutral",
+      "positive"
+    ]
+  },
+  "batch_ms_per_review": 0.014672792642225957,
+  "source": "synthetic demo",
+  "quality": {
+    "raw_rows": 1203,
+    "invalid_rows": 2,
+    "duplicate_rows": 10,
+    "clean_rows": 1191
+  },
+  "statistics": {
+    "unit": "product means (one observation per product)",
+    "n_products": 24,
+    "hypothesis": "Pearson correlation of mean taste and mean overall rating = 0",
+    "warning": "Exploratory; scores share a reviewer/rating process, selection bias and confounding remain. Not a causal effect.",
+    "pearson_r": 0.945755837633694,
+    "p_value": 3.2044915160012506e-12,
+    "r_ci_95": [
+      0.876915279227233,
+      0.976574810559593
+    ],
+    "slope": 1.0374862613469926,
+    "intercept": -0.09827884556117406,
+    "r_squared": 0.8944541044182102
+  },
+  "label_definition": "overall <=2.5 negative, <=3.5 neutral, otherwise positive; proxy labels"
+}
